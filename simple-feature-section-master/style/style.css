@@ -1,3 +1,77 @@
+:root{
+    --light-color:   rgb(229, 231, 235);
+    --dark-color:    rgb(33, 41, 54);
+    --primary-color: rgb(157, 163, 174);
+    --bg-color:      rgb( 18, 24, 38);
+
+    --font-family: "Outfit", sans-serif;
+}
+/* Global Styl  
+----------------------------------*/
+
+/* Alternative box model */
+html {
+  box-sizing: border-box;
+}
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+html, body{
+    height: 100%;
+}
 body{
-    background-color: aqua;
+    font-family: var(--font-family);
+    background-image:  url(../resources/Background_image@2x.png) ;
+    background-color: var(--bg-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* Header Styl  
+----------------------------------*/
+header{
+  text-align: center;
+  max-width: 350px;
+  padding: 0 15px;
+}
+h1{
+  color: var(--light-color);
+}
+header p{
+  color: var(--primary-color);
+}
+
+/* Main Styl  
+----------------------------------*/
+main{
+  max-width: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* Article Styl  
+----------------------------------*/
+.card{
+  background-color: rgb(33, 41, 54);
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 300px;
+}
+.card p{
+  padding-right: 50px;
+}
+.icon1{
+  display: inline-block;
+  background-color: #FCEED8;
+  width: 30px;
+  height: 30px;
+  border-radius: 30px;
+  text-align: center;
 }

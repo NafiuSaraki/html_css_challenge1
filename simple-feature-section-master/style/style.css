@@ -37,7 +37,7 @@ header{
   max-width: 350px;
   padding: 0 15px;
 }
-h1{
+h1, h2{
   color: var(--light-color);
 }
 header p{
@@ -66,12 +66,23 @@ main{
 }
 .card p{
   padding-right: 50px;
+  color: var(--primary-color);
 }
-.icon1{
+.card span{
   display: inline-block;
   background-color: #FCEED8;
   width: 30px;
   height: 30px;
   border-radius: 30px;
   text-align: center;
+  padding-top: 4px; 
+}
+.icon1{
+  background-color: #FCEED8;
+}
+.icon2{
+  background-color: #DEE9FC;
+}
+.icon3{
+  background-color: #FBE5E6;
 }
